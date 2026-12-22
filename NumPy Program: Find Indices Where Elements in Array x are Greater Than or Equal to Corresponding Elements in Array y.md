@@ -1,4 +1,4 @@
-<img width="507" height="37" alt="image" src="https://github.com/user-attachments/assets/490f41c7-ecf8-48b1-960b-78ae842baf7b" /># # NumPy Program: Find Indices Where Elements in Array x are Greater Than or Equal to Corresponding Elements in Array y
+/># # NumPy Program: Find Indices Where Elements in Array x are Greater Than or Equal to Corresponding Elements in Array y
 
 ## 🎯 Aim
 To write a Python program using **NumPy** that finds the indices where elements in array `x` are greater than or equal to their corresponding elements in array `y`.
