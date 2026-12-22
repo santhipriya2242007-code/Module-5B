@@ -50,9 +50,10 @@ import numpy as npx = np.array([1, 2, 3, 4, 5])y = np.array([0, 2, 4, 3, 5])indi
 
 ## **🖥️ Output**
 
-<img width="430" height="42" alt="image" src="https://github.com/user-attachments/assets/9c0a3956-b99a-4912-a77d-aad52e968681" />
+```
+Indices where x >= y: (array([0, 1, 3, 4]),)
+```
 
 ## **✅ Result**
 
 Thus, the NumPy program to find the indices where elements in array `x` are greater than or equal to corresponding elements in array `y` was executed successfully.
-
